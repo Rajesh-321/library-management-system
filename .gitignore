@@ -1,0 +1,11 @@
+# Backend
+backend/target/
+backend/.mvn/
+*.class
+*.log
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.DS_Store
